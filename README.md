@@ -1,0 +1,1 @@
+A sophisticated and fully responsive landing page designed to showcase a coffee shop's rich history and interactive menu. Built with semantic HTML and modern CSS, its highly modular architecture ensures that the layout, sections, and styling can be effortlessly adapted to suit any type of local business, restaurant, or service.
